@@ -10,6 +10,8 @@
                 "-Wall",
                 "-Wextra",
                 "-g",
+                "-isysroot",
+                "/Library/Developer/CommandLineTools/SDKs/MacOSX26.5.sdk",
                 "${file}",
                 "-o",
                 "${workspaceFolder}/build/${fileBasenameNoExtension}"

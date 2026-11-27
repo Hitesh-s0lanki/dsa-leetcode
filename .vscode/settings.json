@@ -1,0 +1,8 @@
+{
+  "C_Cpp.errorSquiggles": "disabled",
+  "java.project.sourcePaths": ["src/java"],
+  "code-runner.executorMap": {
+    "java": "cd $dir && java \"$fileName\"",
+    "cpp": "cd $dir && SDKROOT=/Library/Developer/CommandLineTools/SDKs/MacOSX26.5.sdk g++ $fileName -o $fileNameWithoutExt && $dir$fileNameWithoutExt"
+  }
+}
